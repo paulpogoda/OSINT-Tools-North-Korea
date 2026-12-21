@@ -40,10 +40,12 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 - [List of DPRK Companies | Wiki](https://en.wikipedia.org/wiki/List_of_companies_of_North_Korea)
 - [DPRK Reports Database Company Search](https://dprk-reports.org/search?filter%3Aschema=Company)
 - [North Korea Business Directory](https://www.globaldatabase.com/north-korea-companies-database). Paid
+- [North Korea sanctions list](https://savenorthkorea.org/sanctions). UN, US, UK, EU and Japanese listings matched across lists
 
 ## Maps
 - [Mapping North Korea](https://www.mappingnorthkorea.com/map) | See also MNK [Github Repo](https://github.com/MRVDH/mapping-north-korea)
 - [Mapping North Korea at Openstreeetmap Wiki](https://wiki.openstreetmap.org/wiki/Mapping_North_Korea)
+- [Save North Korea map](https://savenorthkorea.org/map). Prison camps, missile bases, markets and county data with sources, plus dated Sentinel-2 images | See also [Github Repo](https://github.com/Ahmet-Dedeler/free-north-korea)
 - Don't forget Google Earth Pro and Sentinel
 
 ## Vehicles
@@ -54,6 +56,7 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 ### Maritime
 - [Nampo Port at Marine Traffic](https://www.marinetraffic.com/en/ais/details/ports/18818?name=NAMPO&country=North-Korea). Read [Navigating Troubled Waters: Unveiling North Korea’s Dark Vessels and AIS Manipulation](https://www.marinetraffic.com/lv/maritime-news/34/risk-and%20compliance/2024/11172/navigating-troubled-waters-unveiling-north-koreas-dark-vesse)
 - [The Korea Maritime Institute](https://www.kmi.re.kr/eng/main/main.do?rbsIdx=1). South Korean Institute with some data about North Korean vessels
+- [Sanctioned North Korean ships](https://savenorthkorea.org/sanctions/ships). Port calls and broadcast identities by IMO number, from Global Fishing Watch data
 - [Track North Korea-linked ships across the region](https://membership.nknews.org/nk-pro-ship-tracker/). Paid
 
 ### Avia
