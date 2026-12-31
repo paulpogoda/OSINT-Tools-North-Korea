@@ -26,7 +26,7 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 - [DPRK Reports Database | Downloadable! — see the About Section](https://dprk-reports.org/). The database and site have been built using OCCRP Aleph. Some sources are hidden from anonymous users. Sign in to see all results you are authorised to access.
 - [38 North DPRK Reference Portal](https://www.38northref.org). The Portal contains resource pages about key North Korean issues, initiatives and facilities, pulling together contextual information and related documents, videos and photos to aid the research process
 - [DPRK at World Intellectual Property Organization Website](https://www.wipo.int/directory/en/details.jsp?country_code=KP)
-- [North Korea on CIA's The World Factbook](https://www.cia.gov/the-world-factbook/countries/korea-north/)
+- [North Korea on the Diplomatica Factbook](https://diplomatica.io/country/north-korea/). A free successor to the CIA World Factbook, which closed in February 2026. Every fact shows its source and year. Last CIA version: [archived page](https://web.archive.org/web/2026/https://www.cia.gov/the-world-factbook/countries/korea-north/)
 - [NK News](https://www.nknews.org) and [NK PRO](https://www.nknews.org/pro/) in English.
 
 ### DPRK Websites that could be useful in OSINT
